@@ -1,0 +1,83 @@
+HTML_INPUT_PART1.htm
+100%
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>HTML Input Validation Example with Select and Datalist</title>
+
+<style>
+
+button {
+color:green;
+font-size: 16px;
+
+}
+
+</style>
+</head>
+<body>
+<h2>Form with HTML5 Validation (Select and Datalist)</h2>
+
+
+<form action="#" method="post">
+  <!-- Text input with minimum length -->
+  <label for="name">Name (min 3 characters):</label><br/>
+  <input type="text" id="name" name="name" minlength="3" maxlength="3" autocomplete="on" placeholder="Username of your gmail" required /><br/><br/>
+  
+  <!-- Email input -->
+  <label for="email">Email:</label><br/>
+  <input type="email" id="email" name="email" autocomplete="off" required /><br/><br/>
+
+
+ <!-- Email input -->
+  <label for="attachment">Attachment:Upload a document (PDF, DOC, JPG, PNG only):</label><br/>
+  <input type="file" id="attachment" name="attachment" accept=".pdf,.doc,.docx,.jpg,.png" mutiple required /><br/><br/>
+  
+  <!-- Number input with min and max -->
+  <label for="age">Age (18 to 120):</label><br/>
+  <input type="number" id="age" name="age" min="18" max="120" required /><br/><br/>
+  
+  <!-- Password with length constraints -->
+  <label for="password">Password (6-12 characters):</label><br/>
+  <input type="password" id="password" name="password" minlength="6" maxlength="12" required /><br/><br/>
+  
+  <!-- Tel input with pattern for 10 digits -->
+  <label for="phone">Phone Number (10 digits):</label><br/>
+  <input type="tel" id="phone" name="phone" pattern="\d{10}" required /><br/><br/>
+  
+  <!-- URL input -->
+  <label for="website">Website URL:</label><br/>
+  <input type="url" id="website" name="website" placeholder="https://example.com"/><br/><br/>
+  
+  <!-- Dropdown (Select) -->
+  <label for="country">Country:</label><br/>
+  <select id="country" name="country" required>
+    <option value="">Select a country</option>
+    <option value="nepal">Nepal</option>
+    <option value="india">India</option>
+    <option value="usa">USA</option>
+    <option value="uk">UK</option>
+  </select><br/><br/>
+  
+  <!-- Datalist (Suggestions) -->
+  <label for="city">City (Suggestions):</label><br/>
+  <input type="text" id="city" name="city" list="citylist" required />
+  <datalist id="citylist">
+    <option value="Kathmandu">
+    <option value="Delhi">
+    <option value="New York">
+    <option value="London">
+  </datalist><br/><br/>
+  
+  <!-- Checkbox -->
+  <input type="checkbox" id="terms" name="terms" required />
+  <label for="terms">I agree to the terms and conditions</label><br/><br/>
+
+  <button type="submit" style="color:green; font-size:16px;">Submit</button>
+  <button type="reset">Clear</button>
+
+</form>
+</body>
+</html>
+Displaying HTML_INPUT_PART1.htm.
